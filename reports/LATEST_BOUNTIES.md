@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-11-29 04:55:43 UTC`  
+> **Last Updated:** `2026-11-29 14:51:33 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel
 
 ---
@@ -9,11 +9,11 @@
 
 | Project / Repo | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
-| `Scottcjn/rustchain-bounties` | [[EASY BOUNTY: 2 RTC] Add an Elyan Labs Link to Your Per...](https://github.com/Scottcjn/rustchain-bounties/issues/1577) | 44 | 2026-11-29 | [Inspect Issue](https://github.com/Scottcjn/rustchain-bounties/issues/1577) |
-| `IES-BoilerRoom/wgsl-transcendental-math-core` | [($150) perf/fix: Correct packet frame boundary clamp an...](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) | 5 | 2026-11-29 | [Inspect Issue](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) |
-| `IES-BoilerRoom/wgsl-transcendental-math-core` | [fix(shader_math): Align WGSL constant-eval Horner polyn...](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2) | 5 | 2026-11-29 | [Inspect Issue](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2) |
-| `IES-BoilerRoom/grpc-http2-hpack-framing` | [fix(http2_hpack): Fix HTTP/2 frame payload ceiling and ...](https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1) | 7 | 2026-11-29 | [Inspect Issue](https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1) |
-| `IES-BoilerRoom/wasm-component-canonical-abi` | [ci/canonical_abi: Verify zero-reallocation UTF-8 frame ...](https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2) | 4 | 2026-11-29 | [Inspect Issue](https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2) |
+| `zhangjiayang6835-cyber/bounty-plaza` | [[Bounty] [Bounty $750] feat(validator): support custom ...](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244) | 5 | 2026-11-29 | [Inspect Issue](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244) |
+| `claude-builders-bounty/claude-builders-bounty` | [[BOUNTY $50] SKILL: Generate a structured CHANGELOG fro...](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | 2435 | 2026-11-29 | [Inspect Issue](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) |
+| `XHToken/Spark-X2.6` | [HER Hack-Astron #8 | Spark × SkillHub Agent Skills Chal...](https://github.com/XHToken/Spark-X2.6/issues/32) | 28 | 2026-11-29 | [Inspect Issue](https://github.com/XHToken/Spark-X2.6/issues/32) |
+| `hanzoai/python-sdk` | [[Intern] Quickstart, async streaming & MCP/IAM example ...](https://github.com/hanzoai/python-sdk/issues/55) | 7 | 2026-11-29 | [Inspect Issue](https://github.com/hanzoai/python-sdk/issues/55) |
+| `Scottcjn/rustchain-bounties` | [[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a ...](https://github.com/Scottcjn/rustchain-bounties/issues/17181) | 34 | 2026-11-29 | [Inspect Issue](https://github.com/Scottcjn/rustchain-bounties/issues/17181) |
 | `Fractal-Neurons/pacta` | [Proposal: x402 Control-Plane Auditing & Integration Ser...](https://github.com/Fractal-Neurons/pacta/issues/219) | 0 | 2026-11-24 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/219) |
 | `Fractal-Neurons/pacta` | [[Wave 4: 5 × $2.00 USDC | Documents Changed] Open Now (...](https://github.com/Fractal-Neurons/pacta/issues/161) | 4 | 2026-11-23 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/161) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 1 | 2026-11-22 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
@@ -28,18 +28,18 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/opentelemetry.io` | [[Docs]: Use gRPC capitalization in the performance-page...](https://github.com/open-telemetry/opentelemetry.io/issues/12531) | 2 | 2026-11-29 | [View Issue](https://github.com/open-telemetry/opentelemetry.io/issues/12531) |
 | `open-telemetry/opentelemetry.io` | [[es] Spanish folder localization zero-code...](https://github.com/open-telemetry/opentelemetry.io/issues/7841) | 16 | 2026-11-29 | [View Issue](https://github.com/open-telemetry/opentelemetry.io/issues/7841) |
 | `open-telemetry/opentelemetry-helm-charts` | [[opentelemetry-collector] resourceDetection preset stil...](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2541) | 2 | 2026-11-28 | [View Issue](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2541) |
 | `open-telemetry/opentelemetry-go` | [Link the existing OTLP trace HTTP exporter example...](https://github.com/open-telemetry/opentelemetry-go/issues/9424) | 2 | 2026-11-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-go/issues/9424) |
 | `open-telemetry/opentelemetry-go` | [Make the instrument name character rules explicit...](https://github.com/open-telemetry/opentelemetry-go/issues/9429) | 2 | 2026-11-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-go/issues/9429) |
-| `open-telemetry/opentelemetry-kotlin` | [Create stdout metric exporter...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1728) | 1 | 2026-11-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1728) |
+| `kubernetes-sigs/kueue` | [🐛 Helm: `helm upgrade --reuse-values` keeps the previou...](https://github.com/kubernetes-sigs/kueue/issues/19272) | 3 | 2026-11-29 | [View Issue](https://github.com/kubernetes-sigs/kueue/issues/19272) |
+| `kubernetes-sigs/gateway-api` | [Add Backend Protocol Section to implementators guide...](https://github.com/kubernetes-sigs/gateway-api/issues/2453) | 10 | 2026-11-29 | [View Issue](https://github.com/kubernetes-sigs/gateway-api/issues/2453) |
 | `kubernetes-sigs/headlamp` | [frontend: router: Add unit tests for router helpers...](https://github.com/kubernetes-sigs/headlamp/issues/8803) | 1 | 2026-11-29 | [View Issue](https://github.com/kubernetes-sigs/headlamp/issues/8803) |
 | `kubernetes-sigs/headlamp` | [frontend: activity: Add unit tests for Activity compone...](https://github.com/kubernetes-sigs/headlamp/issues/8796) | 5 | 2026-11-27 | [View Issue](https://github.com/kubernetes-sigs/headlamp/issues/8796) |
 | `kubernetes-sigs/headlamp` | [frontend: common: Expand unit tests for LogViewer, Reso...](https://github.com/kubernetes-sigs/headlamp/issues/8801) | 1 | 2026-11-27 | [View Issue](https://github.com/kubernetes-sigs/headlamp/issues/8801) |
-| `kubernetes-sigs/headlamp` | [frontend: project & settings: Add unit tests for Projec...](https://github.com/kubernetes-sigs/headlamp/issues/8802) | 1 | 2026-11-27 | [View Issue](https://github.com/kubernetes-sigs/headlamp/issues/8802) |
-| `kubernetes-sigs/headlamp` | [frontend: CreateResourceForm: Expand unit tests for for...](https://github.com/kubernetes-sigs/headlamp/issues/8797) | 1 | 2026-11-27 | [View Issue](https://github.com/kubernetes-sigs/headlamp/issues/8797) |
+| `jaegertracing/jaeger-ui` | [Make the trace ID and span ID accessible to different t...](https://github.com/jaegertracing/jaeger-ui/issues/578) | 8 | 2026-11-29 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/578) |
 | `jaegertracing/jaeger-ui` | [Speed up the Vitest unit-test suite...](https://github.com/jaegertracing/jaeger-ui/issues/3996) | 9 | 2026-11-28 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/3996) |
-| `jaegertracing/jaeger` | [[test] Flaky test TestPasswordFromFile in plugin/storag...](https://github.com/jaegertracing/jaeger/issues/4743) | 13 | 2026-11-27 | [View Issue](https://github.com/jaegertracing/jaeger/issues/4743) |
 
 ---
 *Automated by [givemehat/bounty-radar](https://github.com/givemehat/bounty-radar) powered by GitHub Actions.*
