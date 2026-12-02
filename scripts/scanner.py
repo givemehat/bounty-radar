@@ -8,6 +8,7 @@ Includes multi-channel alerting for Discord and Telegram.
 import os
 import sys
 import json
+import time
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone
@@ -31,13 +32,40 @@ def fetch_github_api(url):
         print(f"Error querying {url}: {e}", file=sys.stderr)
         return None
 
-def search_issues(query, limit=10):
+EXCLUDED_REPOS = {
+    "zhangjiayang6835-cyber/bounty-plaza",
+    "Ikalus1988/MisakaNet",
+    "limitlessprojects/Go-Hybrid",
+    "Scottcjn/rustchain-bounties",
+    "tadanobutubutu/screeps",
+    "claude-builders-bounty/claude-builders-bounty",
+    "Daisuke134/anicca",
+}
+
+
+def search_issues(query, limit=10, sort="created"):
+    time.sleep(1.5)
     encoded = urllib.parse.quote(query)
-    url = f"https://api.github.com/search/issues?q={encoded}&sort=updated&order=desc&per_page={limit}"
+    url = f"https://api.github.com/search/issues?q={encoded}&sort={sort}&order=desc&per_page={limit}"
     data = fetch_github_api(url)
     if data and "items" in data:
         return data["items"]
     return []
+
+
+def count_open_prs(repo, issue_number):
+    """Count open PRs referencing this issue via the REST timeline API (avoids Search API rate limits)."""
+    url = f"https://api.github.com/repos/{repo}/issues/{issue_number}/timeline?per_page=50"
+    data = fetch_github_api(url)
+    if not isinstance(data, list):
+        return -1
+    open_prs = set()
+    for ev in data:
+        if ev.get("event") == "cross-referenced":
+            issue = ev.get("source", {}).get("issue", {})
+            if issue.get("pull_request") and issue.get("state") == "open":
+                open_prs.add(issue.get("number"))
+    return len(open_prs)
 
 def send_discord_alert(bounties):
     if not DISCORD_WEBHOOK_URL or not bounties:
@@ -101,38 +129,57 @@ def main():
     print("Starting Bounty & CNCF Radar Scan...")
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
-    # 1. Web3 Cash Bounties ($20 - $500+)
+    # 1. High-Signal Unassigned Cash Bounties (Low Competition)
     web3_queries = [
-        ('label:bounty is:open is:issue "USDC" OR "USD"', "$20-$100+ USDC Bounties"),
-        ('repo:Fractal-Neurons/pacta is:open is:issue', "Pacta Verification Bounties"),
-        ('org:safetrustcr is:open is:issue', "SafeTrust Protocols"),
-        ('org:Trust-Analysis is:open is:issue', "Trust-Analysis Bounties"),
+        ('label:bounty is:open is:issue no:assignee "$"', "Unassigned USD Bounties"),
+        ('label:bounty is:open is:issue no:assignee "USDC" OR "USD"', "Unassigned USDC/USD Bounties"),
+        ('"algora-pbc" is:open is:issue no:assignee', "Algora Stripe Bounties"),
+        ('repo:Fractal-Neurons/pacta is:open is:issue no:assignee', "Pacta Verification Bounties"),
+        ('org:safetrustcr is:open is:issue no:assignee', "SafeTrust Protocols"),
     ]
 
-    # 2. CNCF & Linux Foundation High-Impact Issues
+    # 2. CNCF & Linux Foundation High-Impact Issues (Unassigned)
     cncf_queries = [
-        ('org:open-telemetry is:open is:issue label:"good first issue"', "OpenTelemetry (CNCF Graduated)"),
-        ('org:kubernetes-sigs is:open is:issue label:"good first issue"', "Kubernetes SIGs (LFX Mentorship)"),
-        ('org:jaegertracing is:open is:issue label:"good first issue"', "Jaeger Tracing (CNCF Graduated)"),
-        ('org:kyverno is:open is:issue label:"good first issue"', "Kyverno Policy Engine (CNCF Graduated)"),
+        ('org:open-telemetry is:open is:issue no:assignee label:"good first issue"', "OpenTelemetry (CNCF Graduated)"),
+        ('org:kubernetes-sigs is:open is:issue no:assignee label:"good first issue"', "Kubernetes SIGs (LFX Mentorship)"),
+        ('org:jaegertracing is:open is:issue no:assignee label:"good first issue"', "Jaeger Tracing (CNCF Graduated)"),
+        ('org:kyverno is:open is:issue no:assignee label:"good first issue"', "Kyverno Policy Engine (CNCF Graduated)"),
     ]
 
     web3_results = []
+    seen_urls = set()
     for q, label in web3_queries:
-        items = search_issues(q, limit=5)
+        items = search_issues(q, limit=10, sort="created")
         for item in items:
+            url = item.get("html_url", "")
+            if not url or url in seen_urls:
+                continue
+            repo = item.get("repository_url", "").replace("https://api.github.com/repos/", "")
+            if repo in EXCLUDED_REPOS or "BountyScout" in repo:
+                continue
+            if item.get("assignees"):
+                continue
+            comments = item.get("comments", 0)
+            if comments > 15:
+                continue
+            issue_number = item.get("number")
+            open_prs = count_open_prs(repo, issue_number) if issue_number else -1
+            if open_prs > 1:
+                continue
+            seen_urls.add(url)
             web3_results.append({
                 "category": label,
                 "title": item.get("title", ""),
-                "html_url": item.get("html_url", ""),
-                "repo": item.get("repository_url", "").replace("https://api.github.com/repos/", ""),
-                "comments": item.get("comments", 0),
+                "html_url": url,
+                "repo": repo,
+                "comments": comments,
+                "open_prs": open_prs,
                 "updated_at": item.get("updated_at", "")[:10]
             })
 
     cncf_results = []
     for q, label in cncf_queries:
-        items = search_issues(q, limit=5)
+        items = search_issues(q, limit=5, sort="updated")
         for item in items:
             cncf_results.append({
                 "category": label,
@@ -166,21 +213,22 @@ def main():
     report_content = f"""# 📡 Live Bounty & Mentorship Radar Report
 
 > **Last Updated:** `{timestamp}`  
-> **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel
+> **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
 
-## 💰 Active Web3 Cash Bounties ($20 – $500+ USDC)
+## 💰 Active Low-Competition Cash Bounties (Unassigned, ≤1 Open PR)
 
-| Project / Repo | Issue Title | Comments | Updated | Action |
-|---|---|:---:|:---:|---|
+| Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
+|---|---|:---:|:---:|:---:|---|
 """
 
     if not web3_results:
-        report_content += "| No active unassigned bounties detected in this cycle | - | - | - | Check again next cycle |\n"
+        report_content += "| No low-competition unassigned bounties detected in this cycle | - | - | - | - | Check again next cycle |\n"
     else:
-        for b in web3_results[:12]:
-            report_content += f"| `{b['repo']}` | [{b['title'][:55]}...]({b['html_url']}) | {b['comments']} | {b['updated_at']} | [Inspect Issue]({b['html_url']}) |\n"
+        for b in web3_results[:15]:
+            pr_str = str(b["open_prs"]) if b["open_prs"] >= 0 else "?"
+            report_content += f"| `{b['repo']}` | [{b['title'][:55]}...]({b['html_url']}) | {pr_str} | {b['comments']} | {b['updated_at']} | [Inspect Issue]({b['html_url']}) |\n"
 
     report_content += """
 ---
