@@ -40,6 +40,7 @@ EXCLUDED_REPOS = {
     "tadanobutubutu/screeps",
     "claude-builders-bounty/claude-builders-bounty",
     "Daisuke134/anicca",
+    "alfrexo95/bounty-bot",
 }
 
 
