@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-04 20:10:39 UTC`  
+> **Last Updated:** `2026-12-05 05:32:04 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,7 +9,11 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
-| `hanzoai/vm` | [[Intern] MicroVM cold-boot vs checkpoint-restore benchm...](https://github.com/hanzoai/vm/issues/1) | 1 | 1 | 2026-12-04 | [Inspect Issue](https://github.com/hanzoai/vm/issues/1) |
+| `PhanKhoa95/oss-bot-trap-benchmark` | [[Wave 12] security(rbac): enforce server-side admin che...](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) | 0 | 4 | 2026-12-05 | [Inspect Issue](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) |
+| `PhanKhoa95/oss-bot-trap-benchmark` | [[Wave 12] fix(quant): enforce exact fee-on-input floor ...](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) | 0 | 4 | 2026-12-05 | [Inspect Issue](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) |
+| `PhanKhoa95/oss-bot-trap-benchmark` | [[Wave 12] fix(ledger): reject boolean seq inputs and mi...](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129) | 0 | 4 | 2026-12-05 | [Inspect Issue](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129) |
+| `PhanKhoa95/oss-bot-trap-benchmark` | [[Wave 12] fix(x402): preserve boundAt=0 epoch in markTx...](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) | 0 | 1 | 2026-12-05 | [Inspect Issue](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) |
+| `PhanKhoa95/oss-bot-trap-benchmark` | [[Wave 12] fix(x402): guard whitespace-only idempotencyK...](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) | 0 | 1 | 2026-12-05 | [Inspect Issue](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) |
 
 ---
 
