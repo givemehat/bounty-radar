@@ -41,6 +41,18 @@ EXCLUDED_REPOS = {
     "claude-builders-bounty/claude-builders-bounty",
     "Daisuke134/anicca",
     "alfrexo95/bounty-bot",
+    "relayhop/sn-monetization-runtime",
+    "PhanKhoa95/oss-bot-trap-benchmark",
+    "jarvismorphe/jarvis-patches",
+    "fitzss/valun-open",
+    "incidere/solana-agent-bounties",
+    "siccfo/sic-escrow",
+    "lefttosolve2/open-math-agents",
+    "dbourdeau/cyphersolver",
+    "xpex-systems-ai/GXEON-Wallet-Command-Center",
+    "tradermarketcap/tradermarketcap-open",
+    "freedom-winds/BountyScout",
+    "HCTDIP/corps-jobs",
 }
 
 
