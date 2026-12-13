@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-12 09:02:05 UTC`  
+> **Last Updated:** `2026-12-13 03:40:49 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,8 +9,8 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
-| `dmarzzz/bounty-tmplpath` | [[loaders] Transform names before lookup...](https://github.com/dmarzzz/bounty-tmplpath/issues/6) | 1 | 2 | 2026-12-09 | [Inspect Issue](https://github.com/dmarzzz/bounty-tmplpath/issues/6) |
-| `dmarzzz/bounty-tmplpath` | [[loaders] Remember where a template was found...](https://github.com/dmarzzz/bounty-tmplpath/issues/5) | 1 | 2 | 2026-12-08 | [Inspect Issue](https://github.com/dmarzzz/bounty-tmplpath/issues/5) |
+| `bshelby88/raen-bounties` | [BOUNTY: End-to-end wrapper for one paid gateway tool (c...](https://github.com/bshelby88/raen-bounties/issues/38) | 0 | 0 | 2026-12-12 | [Inspect Issue](https://github.com/bshelby88/raen-bounties/issues/38) |
+| `bshelby88/raen-bounties` | [BOUNTY: Python x402 client for the MCP gateway paid too...](https://github.com/bshelby88/raen-bounties/issues/37) | 0 | 0 | 2026-12-12 | [Inspect Issue](https://github.com/bshelby88/raen-bounties/issues/37) |
 
 ---
 
