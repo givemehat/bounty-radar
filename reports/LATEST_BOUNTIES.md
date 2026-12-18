@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-18 17:12:54 UTC`  
+> **Last Updated:** `2026-12-18 21:28:54 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -19,11 +19,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/semantic-conventions-genai` | [Rename `gen_ai.operation.name` values to verb-first nam...](https://github.com/open-telemetry/semantic-conventions-genai/issues/878) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/semantic-conventions-genai/issues/878) |
+| `open-telemetry/opentelemetry-kotlin` | [`meter_provider` in a YAML config file is dropped witho...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1990) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1990) |
 | `open-telemetry/semantic-conventions-genai` | [Agent span token usage should count only the invocation...](https://github.com/open-telemetry/semantic-conventions-genai/issues/873) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/semantic-conventions-genai/issues/873) |
 | `open-telemetry/opentelemetry-lambda` | [Use aws resource detector in ruby layer...](https://github.com/open-telemetry/opentelemetry-lambda/issues/2740) | 3 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-lambda/issues/2740) |
 | `open-telemetry/opentelemetry-lambda` | [Use aws resource detector in python layer...](https://github.com/open-telemetry/opentelemetry-lambda/issues/2742) | 3 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-lambda/issues/2742) |
-| `open-telemetry/semantic-conventions-genai` | [Don't record encrypted reasoning in reasoning part `con...](https://github.com/open-telemetry/semantic-conventions-genai/issues/875) | 2 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/semantic-conventions-genai/issues/875) |
-| `open-telemetry/opentelemetry-go-compile-contrib` | [refactor(instrumentation/database/sql): pre-size reques...](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/70) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/70) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
 | `kubernetes-sigs/kubectl-validate` | [Usage with CI?...](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) | 17 | 2026-12-13 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) |
