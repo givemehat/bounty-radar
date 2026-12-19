@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-19 11:19:22 UTC`  
+> **Last Updated:** `2026-12-19 16:21:41 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -18,11 +18,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
-| `open-telemetry/opentelemetry-go-compile-instrumentation` | [feat(tool): rule schema linter (detect invalid selector...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/543) | 5 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/543) |
-| `open-telemetry/opentelemetry-kotlin` | [Environment values with YAML special characters make SD...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1962) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1962) |
-| `open-telemetry/opentelemetry-kotlin` | [`Tracer.enabled()` returns true in compat when no span ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1936) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1936) |
-| `open-telemetry/opentelemetry-kotlin` | [Add getter or setter for passing context through enviro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) |
-| `open-telemetry/opentelemetry-kotlin` | [The Kotlin SDK ignores all metrics environment variable...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1985) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1985) |
+| `open-telemetry/opentelemetry-kotlin` | [Observable metric measurements lose attributes above 12...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1928) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1928) |
+| `open-telemetry/opentelemetry-kotlin` | [On JS, a config file makes SDK creation throw, but the ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) |
+| `open-telemetry/opentelemetry-kotlin` | [OTLP exporters still read environment variables when `O...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1975) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1975) |
+| `open-telemetry/opentelemetry-kotlin` | [A throwing logger or tracer configurator disables the s...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1955) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1955) |
+| `open-telemetry/opentelemetry-kotlin` | [In compat, a later `resource { }` overrides a signal's ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1932) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1932) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
 | `kubernetes-sigs/kubectl-validate` | [Usage with CI?...](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) | 17 | 2026-12-13 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) |
