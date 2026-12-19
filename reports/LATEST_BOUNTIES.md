@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-19 03:25:53 UTC`  
+> **Last Updated:** `2026-12-19 11:19:22 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -18,11 +18,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
-| `open-telemetry/opentelemetry-kotlin` | [Exporter names `logging` and `otlp/stdout` are ignored ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1971) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1971) |
-| `open-telemetry/opentelemetry-kotlin` | [`meter_provider` in a YAML config file is dropped witho...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1990) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1990) |
-| `open-telemetry/opentelemetry-lambda` | [Use aws resource detector in ruby layer...](https://github.com/open-telemetry/opentelemetry-lambda/issues/2740) | 3 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-lambda/issues/2740) |
-| `open-telemetry/opentelemetry-go-compile-contrib` | [refactor(instrumentation/database/sql): pre-size reques...](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/70) | 1 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/70) |
-| `open-telemetry/otel-arrow` | [[OtapLogsView] centralize transport-optimized ID guard...](https://github.com/open-telemetry/otel-arrow/issues/2824) | 10 | 2026-12-18 | [View Issue](https://github.com/open-telemetry/otel-arrow/issues/2824) |
+| `open-telemetry/opentelemetry-go-compile-instrumentation` | [feat(tool): rule schema linter (detect invalid selector...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/543) | 5 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/543) |
+| `open-telemetry/opentelemetry-kotlin` | [Environment values with YAML special characters make SD...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1962) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1962) |
+| `open-telemetry/opentelemetry-kotlin` | [`Tracer.enabled()` returns true in compat when no span ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1936) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1936) |
+| `open-telemetry/opentelemetry-kotlin` | [Add getter or setter for passing context through enviro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) |
+| `open-telemetry/opentelemetry-kotlin` | [The Kotlin SDK ignores all metrics environment variable...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1985) | 1 | 2026-12-19 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1985) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
 | `kubernetes-sigs/kubectl-validate` | [Usage with CI?...](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) | 17 | 2026-12-13 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) |
