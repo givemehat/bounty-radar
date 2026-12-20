@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-19 20:46:10 UTC`  
+> **Last Updated:** `2026-12-20 03:05:12 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -11,6 +11,8 @@
 |---|---|:---:|:---:|:---:|---|
 | `Fractal-Neurons/pacta` | [x402: PAYMENT-REQUIRED header on /v1/x402/dossier is 8,...](https://github.com/Fractal-Neurons/pacta/issues/222) | 0 | 0 | 2026-12-18 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/222) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 0 | 1 | 2026-11-22 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
+| `safetrustcr/dApp-SafeTrust` | [docs(architecture): fix multi-tenant.md, the safetrust ...](https://github.com/safetrustcr/dApp-SafeTrust/issues/663) | 0 | 11 | 2026-12-20 | [Inspect Issue](https://github.com/safetrustcr/dApp-SafeTrust/issues/663) |
+| `safetrustcr/dApp-SafeTrust` | [docs(architecture): fix data-model.md, hotel tables liv...](https://github.com/safetrustcr/dApp-SafeTrust/issues/662) | 0 | 14 | 2026-12-20 | [Inspect Issue](https://github.com/safetrustcr/dApp-SafeTrust/issues/662) |
 
 ---
 
@@ -28,8 +30,8 @@
 | `kubernetes-sigs/kubectl-validate` | [Usage with CI?...](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) | 17 | 2026-12-13 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) |
 | `kubernetes-sigs/kubespray` | [kubelet graceful node shutdown disabled on Ubuntu: unat...](https://github.com/kubernetes-sigs/kubespray/issues/13861) | 6 | 2026-12-11 | [View Issue](https://github.com/kubernetes-sigs/kubespray/issues/13861) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Emit Metric for all ingresses/services that create ALB/...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/2908) | 7 | 2026-12-09 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/2908) |
+| `jaegertracing/jaeger` | [Retire the 16-character trace ID form and settle on 32 ...](https://github.com/jaegertracing/jaeger/issues/9717) | 12 | 2026-12-19 | [View Issue](https://github.com/jaegertracing/jaeger/issues/9717) |
 | `jaegertracing/jaeger-ui` | [Speed up the Vitest unit-test suite...](https://github.com/jaegertracing/jaeger-ui/issues/3996) | 16 | 2026-12-19 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/3996) |
-| `jaegertracing/jaeger-ui` | [[chore]: Contextual controls in span row in trace timel...](https://github.com/jaegertracing/jaeger-ui/issues/4418) | 5 | 2026-12-19 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/4418) |
 
 ---
 *Automated by [givemehat/bounty-radar](https://github.com/givemehat/bounty-radar) powered by GitHub Actions.*
