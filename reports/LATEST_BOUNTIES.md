@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-21 23:57:07 UTC`  
+> **Last Updated:** `2026-12-22 05:36:08 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,14 +9,10 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
-| `XHToken/spark-ace-harness` | [HER Hack-Astron #10 | Spark × SparkACEHarness Local Age...](https://github.com/XHToken/spark-ace-harness/issues/7) | 0 | 3 | 2026-12-21 | [Inspect Issue](https://github.com/XHToken/spark-ace-harness/issues/7) |
-| `LBD-Literature-Based-Discovery/conjecture-lab` | [[Bounty · 1.0× First Claim] Audit #219: Nitroplast orga...](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7) | 0 | 1 | 2026-12-21 | [Inspect Issue](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7) |
-| `LBD-Literature-Based-Discovery/conjecture-lab` | [[Bounty · 1.0× First Claim] Audit #252: Pangolins & jer...](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6) | 1 | 1 | 2026-12-21 | [Inspect Issue](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6) |
+| `XHToken/spark-ace-harness` | [HER Hack-Astron #10 | Spark × SparkACEHarness Local Age...](https://github.com/XHToken/spark-ace-harness/issues/7) | 0 | 12 | 2026-12-22 | [Inspect Issue](https://github.com/XHToken/spark-ace-harness/issues/7) |
 | `Fractal-Neurons/pacta` | [x402: PAYMENT-REQUIRED header on /v1/x402/dossier is 8,...](https://github.com/Fractal-Neurons/pacta/issues/222) | 0 | 0 | 2026-12-18 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/222) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 0 | 1 | 2026-11-22 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
-| `safetrustcr/dApp-SafeTrust` | [fix(mcp): hotel reservation reads ask mcp_reader for fi...](https://github.com/safetrustcr/dApp-SafeTrust/issues/671) | 0 | 6 | 2026-12-21 | [Inspect Issue](https://github.com/safetrustcr/dApp-SafeTrust/issues/671) |
-| `safetrustcr/dApp-SafeTrust` | [feat(mcp): add read-only hotel discovery tools so an ag...](https://github.com/safetrustcr/dApp-SafeTrust/issues/670) | 0 | 4 | 2026-12-21 | [Inspect Issue](https://github.com/safetrustcr/dApp-SafeTrust/issues/670) |
-| `safetrustcr/dApp-SafeTrust` | [fix(mcp): correct the safetrust://docs/architecture res...](https://github.com/safetrustcr/dApp-SafeTrust/issues/669) | 0 | 8 | 2026-12-21 | [Inspect Issue](https://github.com/safetrustcr/dApp-SafeTrust/issues/669) |
+| `safetrustcr/landing-SafeTrust` | [Share previews and correct URLs: Open Graph/Twitter car...](https://github.com/safetrustcr/landing-SafeTrust/issues/286) | 0 | 9 | 2026-12-22 | [Inspect Issue](https://github.com/safetrustcr/landing-SafeTrust/issues/286) |
 
 ---
 
