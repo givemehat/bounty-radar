@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-22 05:36:08 UTC`  
+> **Last Updated:** `2026-12-22 13:17:38 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,10 +9,9 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
-| `XHToken/spark-ace-harness` | [HER Hack-Astron #10 | Spark × SparkACEHarness Local Age...](https://github.com/XHToken/spark-ace-harness/issues/7) | 0 | 12 | 2026-12-22 | [Inspect Issue](https://github.com/XHToken/spark-ace-harness/issues/7) |
 | `Fractal-Neurons/pacta` | [x402: PAYMENT-REQUIRED header on /v1/x402/dossier is 8,...](https://github.com/Fractal-Neurons/pacta/issues/222) | 0 | 0 | 2026-12-18 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/222) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 0 | 1 | 2026-11-22 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
-| `safetrustcr/landing-SafeTrust` | [Share previews and correct URLs: Open Graph/Twitter car...](https://github.com/safetrustcr/landing-SafeTrust/issues/286) | 0 | 9 | 2026-12-22 | [Inspect Issue](https://github.com/safetrustcr/landing-SafeTrust/issues/286) |
+| `safetrustcr/landing-SafeTrust` | [Share previews and correct URLs: Open Graph/Twitter car...](https://github.com/safetrustcr/landing-SafeTrust/issues/286) | 0 | 14 | 2026-12-22 | [Inspect Issue](https://github.com/safetrustcr/landing-SafeTrust/issues/286) |
 
 ---
 
