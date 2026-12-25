@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-24 22:24:15 UTC`  
+> **Last Updated:** `2026-12-25 04:05:06 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,9 +9,7 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
-| `digitopia376-sketch/bounty-board` | [[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug b...](https://github.com/digitopia376-sketch/bounty-board/issues/115) | 0 | 0 | 2026-12-24 | [Inspect Issue](https://github.com/digitopia376-sketch/bounty-board/issues/115) |
 | `Solizardking/crust-svm` | [[Bounty][Round 2] Close one core PR #2 limit (optimizer...](https://github.com/Solizardking/crust-svm/issues/7) | 0 | 8 | 2026-12-24 | [Inspect Issue](https://github.com/Solizardking/crust-svm/issues/7) |
-| `Solizardking/crust-svm` | [[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutatio...](https://github.com/Solizardking/crust-svm/issues/6) | 1 | 15 | 2026-12-24 | [Inspect Issue](https://github.com/Solizardking/crust-svm/issues/6) |
 | `Solizardking/crust-svm` | [[Bounty][Round 2] New real-world .crust program with pr...](https://github.com/Solizardking/crust-svm/issues/5) | 1 | 13 | 2026-12-24 | [Inspect Issue](https://github.com/Solizardking/crust-svm/issues/5) |
 | `Fractal-Neurons/pacta` | [x402: PAYMENT-REQUIRED header on /v1/x402/dossier is 8,...](https://github.com/Fractal-Neurons/pacta/issues/222) | 0 | 0 | 2026-12-18 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/222) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 0 | 1 | 2026-11-22 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
