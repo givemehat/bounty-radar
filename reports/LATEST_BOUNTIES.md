@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-25 12:54:38 UTC`  
+> **Last Updated:** `2026-12-25 22:22:03 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -19,11 +19,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/opentelemetry-kotlin` | [A throwing attributes block drops the whole log, event,...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1925) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1925) |
+| `open-telemetry/opentelemetry-kotlin` | [Compat never calls `LogRecordProcessor.enabled()`...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1935) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1935) |
 | `open-telemetry/opentelemetry-python-contrib` | [[instrumentation-grpc] Restore metrics...](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/1042) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/1042) |
 | `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool): binaries built from a clean checkout report ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) | 3 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) |
 | `open-telemetry/opentelemetry-kotlin` | [Add getter or setter for passing context through enviro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) | 2 | 2026-12-24 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) |
-| `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool/internal/setup): add mutex to StateManager to ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/962) | 2 | 2026-12-24 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/962) |
-| `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool/rule): struct `rule's new_field` can silently ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1714) | 1 | 2026-12-24 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1714) |
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
