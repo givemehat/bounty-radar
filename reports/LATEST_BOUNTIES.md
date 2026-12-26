@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-26 04:02:54 UTC`  
+> **Last Updated:** `2026-12-26 12:14:11 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -18,11 +18,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/opentelemetry-kotlin` | [Kotlin loses the recording span when a span is made cur...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1937) | 1 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1937) |
+| `open-telemetry/opentelemetry-kotlin` | [Tracer creates spans with all-zero IDs when no span pro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1938) | 1 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1938) |
+| `open-telemetry/opentelemetry-kotlin` | [The OTLP max response size cannot be configured...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1940) | 1 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1940) |
 | `open-telemetry/opentelemetry-kotlin` | [A throwing attributes block drops the whole log, event,...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1925) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1925) |
 | `open-telemetry/opentelemetry-kotlin` | [Compat never calls `LogRecordProcessor.enabled()`...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1935) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1935) |
-| `open-telemetry/opentelemetry-python-contrib` | [[instrumentation-grpc] Restore metrics...](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/1042) | 1 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/1042) |
-| `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool): binaries built from a clean checkout report ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) | 3 | 2026-12-25 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) |
-| `open-telemetry/opentelemetry-kotlin` | [Add getter or setter for passing context through enviro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) | 2 | 2026-12-24 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1993) |
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
