@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-27 12:27:43 UTC`  
+> **Last Updated:** `2026-12-27 21:45:35 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -18,11 +18,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/opentelemetry-python` | [Add support for OTEL_LOG_LEVEL env variable...](https://github.com/open-telemetry/opentelemetry-python/issues/1059) | 24 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-python/issues/1059) |
+| `open-telemetry/opentelemetry-kotlin` | [On JS, a config file makes SDK creation throw, but the ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) | 1 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) |
 | `open-telemetry/opentelemetry-collector-contrib` | [[receiver/kafka] Make the decompressed batch size limit...](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) | 6 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) |
 | `open-telemetry/opentelemetry-python-contrib` | [Audit and test opentelemetry-instrumentation-pika...](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/974) | 2 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-python-contrib/issues/974) |
 | `open-telemetry/opentelemetry-kotlin` | [OTLP exporters still read environment variables when `O...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1975) | 3 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1975) |
-| `open-telemetry/opentelemetry-kotlin` | [Kotlin loses the recording span when a span is made cur...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1937) | 1 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1937) |
-| `open-telemetry/opentelemetry-kotlin` | [Tracer creates spans with all-zero IDs when no span pro...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1938) | 1 | 2026-12-26 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1938) |
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
