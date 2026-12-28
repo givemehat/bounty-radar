@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-28 04:09:30 UTC`  
+> **Last Updated:** `2026-12-28 15:17:47 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -9,6 +9,7 @@
 
 | Project / Repo | Issue Title | Open PRs | Comments | Updated | Action |
 |---|---|:---:|:---:|:---:|---|
+| `SPLURT-Station/S.P.L.U.R.T-tg` | [[BOUNTY] Suggestion #1383...](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492) | 1 | 2 | 2026-12-28 | [Inspect Issue](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492) |
 | `Fractal-Neurons/pacta` | [x402: PAYMENT-REQUIRED header on /v1/x402/dossier is 8,...](https://github.com/Fractal-Neurons/pacta/issues/222) | 0 | 0 | 2026-12-18 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/222) |
 | `Fractal-Neurons/pacta` | [x402 verdict endpoint rejects valid EIP-3009 signatures...](https://github.com/Fractal-Neurons/pacta/issues/191) | 0 | 1 | 2026-12-28 | [Inspect Issue](https://github.com/Fractal-Neurons/pacta/issues/191) |
 | `safetrustcr/backend-SafeTrust` | [Disable schema introspection for the anonymous role...](https://github.com/safetrustcr/backend-SafeTrust/issues/971) | 0 | 11 | 2026-12-28 | [Inspect Issue](https://github.com/safetrustcr/backend-SafeTrust/issues/971) |
@@ -29,8 +30,8 @@
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
 | `kubernetes-sigs/kubectl-validate` | [Usage with CI?...](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) | 17 | 2026-12-13 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/23) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Emit Metric for all ingresses/services that create ALB/...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/2908) | 7 | 2026-12-09 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/2908) |
+| `jaegertracing/jaeger-idl` | [[Feature]: Support generate pyi for python binding...](https://github.com/jaegertracing/jaeger-idl/issues/100) | 7 | 2026-12-28 | [View Issue](https://github.com/jaegertracing/jaeger-idl/issues/100) |
 | `jaegertracing/docker-protobuf` | [Non-Go plugins don't work on ARM chips...](https://github.com/jaegertracing/docker-protobuf/issues/37) | 2 | 2026-12-26 | [View Issue](https://github.com/jaegertracing/docker-protobuf/issues/37) |
-| `jaegertracing/jaeger-ui` | [Allow highlight spans base on tag in trace detail view...](https://github.com/jaegertracing/jaeger-ui/issues/651) | 11 | 2026-12-24 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/651) |
 
 ---
 *Automated by [givemehat/bounty-radar](https://github.com/givemehat/bounty-radar) powered by GitHub Actions.*
