@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-30 13:29:32 UTC`  
+> **Last Updated:** `2026-12-30 23:09:56 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -19,18 +19,18 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
+| `open-telemetry/opentelemetry-helm-charts` | [[opentelemetry-collector] clusterMetrics preset sends d...](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) | 1 | 2026-12-30 | [View Issue](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) |
 | `open-telemetry/opentelemetry-python` | [Add support for OTEL_LOG_LEVEL env variable...](https://github.com/open-telemetry/opentelemetry-python/issues/1059) | 25 | 2026-12-29 | [View Issue](https://github.com/open-telemetry/opentelemetry-python/issues/1059) |
 | `open-telemetry/opentelemetry-python` | [Support IPv6 transport for Jaeger agent (thrift over UD...](https://github.com/open-telemetry/opentelemetry-python/issues/1559) | 8 | 2026-12-29 | [View Issue](https://github.com/open-telemetry/opentelemetry-python/issues/1559) |
 | `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool): binaries built from a clean checkout report ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) | 4 | 2026-12-28 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) |
 | `open-telemetry/opentelemetry-kotlin` | [On JS, a config file makes SDK creation throw, but the ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) | 1 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) |
-| `open-telemetry/opentelemetry-collector-contrib` | [[receiver/kafka] Make the decompressed batch size limit...](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) | 6 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) |
 | `kubernetes-sigs/karpenter` | [Add `karpenter_pods_disrupted_total` when NodeClaims ar...](https://github.com/kubernetes-sigs/karpenter/issues/2020) | 15 | 2026-12-29 | [View Issue](https://github.com/kubernetes-sigs/karpenter/issues/2020) |
 | `kubernetes-sigs/kubectl-validate` | [Validate from stdin...](https://github.com/kubernetes-sigs/kubectl-validate/issues/32) | 6 | 2026-12-28 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/32) |
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
+| `jaegertracing/jaeger` | [Enable more revive linter rules...](https://github.com/jaegertracing/jaeger/issues/5506) | 45 | 2026-12-30 | [View Issue](https://github.com/jaegertracing/jaeger/issues/5506) |
 | `jaegertracing/jaeger-ui` | [Speed up the Vitest unit-test suite...](https://github.com/jaegertracing/jaeger-ui/issues/3996) | 21 | 2026-12-29 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/3996) |
-| `jaegertracing/jaeger` | [Implement framework to validate backwards compatibility...](https://github.com/jaegertracing/jaeger/issues/6278) | 22 | 2026-12-29 | [View Issue](https://github.com/jaegertracing/jaeger/issues/6278) |
 
 ---
 *Automated by [givemehat/bounty-radar](https://github.com/givemehat/bounty-radar) powered by GitHub Actions.*
