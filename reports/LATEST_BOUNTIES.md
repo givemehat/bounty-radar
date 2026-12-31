@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2026-12-31 04:37:57 UTC`  
+> **Last Updated:** `2026-12-31 13:44:47 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -18,11 +18,11 @@
 
 | Project | Issue Title | Comments | Updated | Action |
 |---|---|:---:|:---:|---|
-| `open-telemetry/opentelemetry-helm-charts` | [[opentelemetry-collector] clusterMetrics preset sends d...](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) | 1 | 2026-12-30 | [View Issue](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) |
+| `open-telemetry/opentelemetry-rust` | [[Feature]: `Clone` for `opentelemetry_sdk::metrics::Str...](https://github.com/open-telemetry/opentelemetry-rust/issues/3820) | 3 | 2026-12-31 | [View Issue](https://github.com/open-telemetry/opentelemetry-rust/issues/3820) |
+| `open-telemetry/opentelemetry-helm-charts` | [[opentelemetry-collector] clusterMetrics preset sends d...](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) | 3 | 2026-12-31 | [View Issue](https://github.com/open-telemetry/opentelemetry-helm-charts/issues/2613) |
 | `open-telemetry/opentelemetry-python` | [Add support for OTEL_LOG_LEVEL env variable...](https://github.com/open-telemetry/opentelemetry-python/issues/1059) | 25 | 2026-12-29 | [View Issue](https://github.com/open-telemetry/opentelemetry-python/issues/1059) |
 | `open-telemetry/opentelemetry-python` | [Support IPv6 transport for Jaeger agent (thrift over UD...](https://github.com/open-telemetry/opentelemetry-python/issues/1559) | 8 | 2026-12-29 | [View Issue](https://github.com/open-telemetry/opentelemetry-python/issues/1559) |
 | `open-telemetry/opentelemetry-go-compile-instrumentation` | [bug(tool): binaries built from a clean checkout report ...](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) | 4 | 2026-12-28 | [View Issue](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1981) |
-| `open-telemetry/opentelemetry-kotlin` | [On JS, a config file makes SDK creation throw, but the ...](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) | 1 | 2026-12-27 | [View Issue](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1931) |
 | `kubernetes-sigs/karpenter` | [Add `karpenter_pods_disrupted_total` when NodeClaims ar...](https://github.com/kubernetes-sigs/karpenter/issues/2020) | 15 | 2026-12-29 | [View Issue](https://github.com/kubernetes-sigs/karpenter/issues/2020) |
 | `kubernetes-sigs/kubectl-validate` | [Validate from stdin...](https://github.com/kubernetes-sigs/kubectl-validate/issues/32) | 6 | 2026-12-28 | [View Issue](https://github.com/kubernetes-sigs/kubectl-validate/issues/32) |
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
