@@ -1,6 +1,6 @@
 # 📡 Live Bounty & Mentorship Radar Report
 
-> **Last Updated:** `2027-01-01 04:53:09 UTC`  
+> **Last Updated:** `2027-01-01 14:18:15 UTC`  
 > **Autonomous Engine:** GitHub Actions 24/7 Cloud Sentinel (Smart Filter: Unassigned & `open_prs <= 1`)
 
 ---
@@ -28,7 +28,7 @@
 | `kubernetes-sigs/cluster-api-provider-gcp` | [GCPCluster network and subnet fields are mutable but up...](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) | 4 | 2026-12-22 | [View Issue](https://github.com/kubernetes-sigs/cluster-api-provider-gcp/issues/1576) |
 | `kubernetes-sigs/aws-load-balancer-controller` | [Question about tagging listeners rules in ALB...](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) | 6 | 2026-12-15 | [View Issue](https://github.com/kubernetes-sigs/aws-load-balancer-controller/issues/3973) |
 | `kubernetes-sigs/kustomize` | [Replacements: better support for targeting `--key=value...](https://github.com/kubernetes-sigs/kustomize/issues/4080) | 16 | 2026-12-14 | [View Issue](https://github.com/kubernetes-sigs/kustomize/issues/4080) |
-| `jaegertracing/jaeger` | [Enable more revive linter rules...](https://github.com/jaegertracing/jaeger/issues/5506) | 45 | 2026-12-30 | [View Issue](https://github.com/jaegertracing/jaeger/issues/5506) |
+| `jaegertracing/jaeger` | [Enable more revive linter rules...](https://github.com/jaegertracing/jaeger/issues/5506) | 46 | 2027-01-01 | [View Issue](https://github.com/jaegertracing/jaeger/issues/5506) |
 | `jaegertracing/jaeger-ui` | [Speed up the Vitest unit-test suite...](https://github.com/jaegertracing/jaeger-ui/issues/3996) | 21 | 2026-12-29 | [View Issue](https://github.com/jaegertracing/jaeger-ui/issues/3996) |
 
 ---
